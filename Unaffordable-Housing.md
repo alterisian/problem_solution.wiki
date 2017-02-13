@@ -1,0 +1,3 @@
+- The UK has unaffordable housing.
+- Successive Governments have promised large building programmes, but rarely deliver.
+- We have a culture that values owning your own home. 
