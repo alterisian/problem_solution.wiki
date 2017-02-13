@@ -1,3 +1,5 @@
-- The UK has unaffordable housing.
-- Successive Governments have promised large building programmes, but rarely deliver.
+- The UK has unaffordable housing at [[record average income to house cost ratios]]
+- Successive Governments have promised large building programmes, but rarely deliver. [[Why don't they deliver?]]
 - We have a culture that values owning your own home. 
+- Many people do not want housing built in their own backyard.
+- Many people do not want their green belt land built on.
