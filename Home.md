@@ -8,5 +8,7 @@ Here we list some problems. Click on the title's link to add why you think they 
 
 [[Politicians Lying]]
 
+[[Lack Of Indepth Journalism]]
+
 [[Overstretched Healthcare System]]
 
