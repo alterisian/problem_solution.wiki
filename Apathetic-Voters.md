@@ -1,0 +1,3 @@
+- Why do poeple not vote?
+- Is it because their vote is in a 'safe seat' and therefore is perceived as not effective?
+- Is it because politicians don't keep their promises?
